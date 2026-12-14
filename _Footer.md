@@ -1,0 +1,1 @@
+Generated from [`docs/`](https://github.com/testrelic-ai/relicdig/tree/main/docs) at [`78d0883`](https://github.com/testrelic-ai/relicdig/commit/78d0883b533eb232c0f43f69feb88608f2c79766). Edit the files there: changes made in the wiki are replaced on the next merge.
